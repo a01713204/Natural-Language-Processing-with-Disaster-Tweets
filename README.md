@@ -27,3 +27,5 @@ Finalmente, se entrenó el modelo seleccionado y se comparó contra un modelo de
 **Ejecución**
 
 El módulo utiliza los datos originales de la carpeta _Datos/_, genera la visualización y pre análisis en _Datos/Visualizacion.py_ y genera sus resultados en _Modelo/GPT2_LoRA._
+
+*Se añade el notebook de python de trabajo inicial.* _Modelo/proyectoredes.ipynb_
